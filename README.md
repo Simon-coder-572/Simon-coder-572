@@ -6,7 +6,7 @@
 
 Building where software meets infrastructure: web applications, Kubernetes, self-hosted platforms and automation.
 
-[Portfolio](https://servernetwerksimon.nl) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/simon-b-01b802294) &nbsp;·&nbsp; [GitLab](https://gitlab.servernet-playground.nl) &nbsp;·&nbsp; [Email](mailto:simon_bloem@outlook.com)
+[Portfolio](https://servernetwerksimon.nl) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/simon-b-01b802294) &nbsp;·&nbsp; [GitLab](https://gitlab.servernet-playground.nl) &nbsp;·&nbsp; [Email](mailto:simon.server@outlook.com)
 
 </div>
 
