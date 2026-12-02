@@ -79,8 +79,3 @@ Second-year HBO-ICT student in the Cloud Engineer profile. Alongside my studies 
 ### Activity
 
 > Most of my work lives on the HvA GitLab and my own [self-hosted GitLab](https://gitlab.servernet-playground.nl), so the activity on this profile shows only a small part of what I build.
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Simon-coder-572&theme=transparent&hide_border=true&hide_title=true&show_icons=true&icon_color=8b949e&text_color=c9d1d9" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Simon-coder-572&theme=transparent&hide_border=true&hide_title=true&layout=compact&text_color=c9d1d9" alt="Top languages" />
-</div>
